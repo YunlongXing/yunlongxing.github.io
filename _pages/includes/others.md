@@ -2,6 +2,7 @@
 # Academic Services
 - **Technical Program Committee**
   - Network and Distributed System Security Symposium (**NDSS**) (2027)
+  - IEEE International Conference on Dependable Systems and Networks (**DSN**) (2027)
 - **Web Chair**
   - International Symposium on Research in Attacks, Intrusions and Defenses (**RAID**) (2027)
 - **Artifacts Evaluation Committee**
