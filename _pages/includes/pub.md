@@ -54,9 +54,9 @@ Xu He, Shu Wang, **Yunlong Xing**, Pengbin Feng, Haining Wang, Qi Li, Songqing C
 - ``TDSC 2023`` **A Hybrid System Call Profiling Approach for Container Protection** [\[paper\]](/publications/tdsc23_Hybrid.pdf)<br>
 **Yunlong Xing\***, Xinda Wang\*, Sadegh Torabi, Zeyu Zhang, Lingguang Lei, and Kun Sun.<br>
 *In the IEEE Transactions on Dependable and Secure Computing (TDSC), 2023*.<br>
-(Impact Factor: 7 as of 2023, \*: co-first authors; **CCF A**)
+(Impact Factor: 7.5 as of 2023, \*: co-first authors; **CCF A**)
 
 - ``FGCS 2022`` **The Devil is in the Detail: Generating System Call Whitelist for Linux Seccomp** [\[paper\]](/publications/fgcs22_Syscall.pdf)<br>
 **Yunlong Xing**, Jiahao Cao, Kun Sun, Fei Yan, and Shengye Wan.<br>
 *In the Future Generation Computer Systems (FGCS), 2022*.<br>
-(Impact Factor: 7.3 as of 2022; **CCF C**)
+(Impact Factor: 7.5 as of 2022; **CCF C**)
