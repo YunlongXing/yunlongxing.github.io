@@ -14,7 +14,7 @@ Mohammad Kavousi, Hui Xue, Yan Chen, Xin Chen, **Yunlong Xing**, Kun Sun, Theres
 - ``USENIX Security 2025`` **DISPATCH: Unraveling Security Patches from Entangled Code Changes** [\[paper\]](/publications/security25_DISPATCH.pdf)<br>
 Shiyu Sun\*, **Yunlong Xing\***, Xinda Wang, Shu Wang, Qi Li, and Kun Sun. <br>
 *In the 34th USENIX Security Symposium (USENIX Security), Seattle, WA, 2025*.<br>
-(**\***: co-first authors; Acceptance Rate: 407 / 2385 = 17.1%, ; **CCF A**)
+(**\***: co-first authors; Acceptance Rate: 407 / 2385 = 17.1% ; **CCF A**)
 
 - ``DIMVA 2025`` **An Empirical Study of Multi-Language Security Patches in Open Source Software** [\[paper\]](/publications/dimva25_Empirical.pdf)<br>
 Shiyu Sun, **Yunlong Xing**, Grant Zou, Xinda Wang, and Kun Sun.<br>
@@ -24,8 +24,7 @@ Shiyu Sun, **Yunlong Xing**, Grant Zou, Xinda Wang, and Kun Sun.<br>
 - ``USENIX Security 2024`` **What IF Is Not Enough? Fixing Null Pointer Dereference With Contextual Check** [\[paper\]](/publications/security24_CONCH.pdf)<br>
 **Yunlong Xing**, Shu Wang, Shiyu Sun, Xu He, Kun Sun, and Qi Li.<br>
 *In the 33rd USENIX Security Symposium (USENIX Security), Philadelphia, PA, 2024*.<br>
-(Acceptance Rate: 417 / 2176 = 19.2%)<br>
-(<span style="color:red">🎖 Top 15 Finalists (among 194 submissions) of CSAW 2024 Applied Research Competition</span>; **CCF A**)
+(<span style="color:red">🎖 Top 15 Finalists (among 194 submissions) of CSAW 2024 Applied Research Competition</span>; Acceptance Rate: 417 / 2176 = 19.2%; **CCF A**)
 
 - ``USENIX Security 2023`` **Cross Container Attacks: The Bewildered eBPF on Clouds** [\[paper\]](/publications/security23_container.pdf)<br>
 Yi He, Roland Guo, **Yunlong Xing**, Xijia Che, Kun Sun, Zhuotao Liu, Ke Xu, and Qi Li.<br>
