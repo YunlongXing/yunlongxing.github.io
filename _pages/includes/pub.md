@@ -46,7 +46,7 @@ Xu He, Shu Wang, **Yunlong Xing**, Pengbin Feng, Haining Wang, Qi Li, Songqing C
 (Acceptance Rate: 35 / 139 = 25.2%; **CCF B**)
 
 ### Journal Papers
-- ``TIFS 2026`` **CAGE: Context-Aware Generation of Security Checks for Memory Error Fixing** <br>
+- ``TIFS 2026`` **CAGE: Context-Aware Generation of Security Checks for Memory Error Fixing** \[paper\] <br>
 **Yunlong Xing**, Shiyu Sun, and Kun Sun.<br>
 *In the IEEE Transactions on Information Forensics & Security (TIFS), 2026*.<br>
 (Impact Factor: 8.7 as of 2026; **CCF A**)
