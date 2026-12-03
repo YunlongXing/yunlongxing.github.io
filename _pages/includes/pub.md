@@ -46,6 +46,11 @@ Xu He, Shu Wang, **Yunlong Xing**, Pengbin Feng, Haining Wang, Qi Li, Songqing C
 (Acceptance Rate: 35 / 139 = 25.2%)
 
 ### Journal Papers
+- ``TIFS 2026`` **CAGE: Context-Aware Generation of Security Checks for Memory Error Fixing** <br>
+**Yunlong Xing**, Shiyu Sun, and Kun Sun.<br>
+*In the IEEE Transactions on Information Forensics & Security (TIFS), 2026*.<br>
+(Impact Factor: 8.7 as of 2026)
+
 - ``TDSC 2023`` **A Hybrid System Call Profiling Approach for Container Protection** [\[paper\]](/publications/tdsc23_Hybrid.pdf)<br>
 **Yunlong Xing\***, Xinda Wang\*, Sadegh Torabi, Zeyu Zhang, Lingguang Lei, and Kun Sun.<br>
 *In the IEEE Transactions on Dependable and Secure Computing (TDSC), 2023*.<br>
