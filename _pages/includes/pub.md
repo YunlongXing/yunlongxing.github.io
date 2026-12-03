@@ -14,7 +14,7 @@ Mohammad Kavousi, Hui Xue, Yan Chen, Xin Chen, **Yunlong Xing**, Kun Sun, Theres
 - ``USENIX Security 2025`` **DISPATCH: Unraveling Security Patches from Entangled Code Changes** [\[paper\]](/publications/security25_DISPATCH.pdf)<br>
 Shiyu Sun\*, **Yunlong Xing\***, Xinda Wang, Shu Wang, Qi Li, and Kun Sun. <br>
 *In the 34th USENIX Security Symposium (USENIX Security), Seattle, WA, 2025*.<br>
-(**\***: co-first authors; Acceptance Rate: 407 / 2385 = 17.1% ; **CCF A**)
+(**\***: co-first authors; Acceptance Rate: 407 / 2385 = 17.1%; **CCF A**)
 
 - ``DIMVA 2025`` **An Empirical Study of Multi-Language Security Patches in Open Source Software** [\[paper\]](/publications/dimva25_Empirical.pdf)<br>
 Shiyu Sun, **Yunlong Xing**, Grant Zou, Xinda Wang, and Kun Sun.<br>
